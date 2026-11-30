@@ -152,3 +152,4 @@ body:has(.home-plan-one) .site-header { background:#082945; box-shadow:none; }.s
 @media (max-width:860px) { .product-production-hero-image { min-height:300px; box-shadow:none; }.production-gallery { grid-template-columns:1fr; gap:16px; margin-top:26px; } }
 @media (max-width:860px) { .production-stock-photo { box-shadow:none; }.production-stock-photo img { min-height:260px; } }
 @media (max-width:560px) { .technical-spec-table th,.technical-spec-table td { padding:9px 8px; font-size:12px; }.technical-spec-table th { width:42%; } }
+.static-hero-grid.white-crochet-hero { grid-template-columns:1fr; }.white-crochet-hero .static-hero-copy { max-width:1000px; }.white-crochet-hero .static-hero-copy .lead { max-width:900px; }
